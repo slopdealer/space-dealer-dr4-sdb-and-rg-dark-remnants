@@ -1,0 +1,36 @@
+# Space Dealer Study AS-040: All-Sky Gaia DR4 Discovery of Nine Wide-Orbit Hot Subdwarf (sdOB/sdB) + Dark Compact-Remnant Binaries and Eight Uncatalogued Red-Giant Dormant Neutron-Star and Mass-Gap Candidates
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
+**Study ID:** AS-040
+**License:** MIT
+**Paper URL:** https://slopdealer.com/research/papers/as-040/
+
+## Overview
+
+This open-data publication archive accompanies Space Dealer Study AS-040. Combining a 100% all-sky Gaia Data Release 4 (DR4) non-single-star census across all 12 nested HEALPix Level-0 sky faces (`22,208` blue wide-orbit rows, `21,911` unique stars) with CatWISE2020 infrared twin-main-sequence exclusion, `10,000`-draw Monte Carlo dynamical mass posteriors, direct 66-month ESA Gaia DR4 `EpochPhotometry` Cloud-Parquet stability verification (`27/27` targets), `eRASS1` / `AAVSO VSX` / `15"` neighbor vetting, and crisp `30" x 30"` optical sky cutouts (`12/12` Gold isolated, `min pixel_std = 25.1`), AS-040 delivers two zero-overlap dark-remnant discovery populations:
+
+1. **Track A (All-Sky Wide-Orbit Hot Subdwarf `sdOB/sdB` + Dark Compact-Remnant Census):** Blindly recovers `Gaia-BH6` (`DR4 482419939396318208`), DR4 BH `2047645660063606144`, `AS-025/027` (`5802024079827080448`), and `BPS BS 16981-0016` (`DR4 3649963989549165440`, Geier et al. 2023 A&A 677, A11), while rejecting `176` luminous composite `sdB + F/G/K` binaries and blends to uncover **17 unpublished, visually isolated wide-orbit `sdOB/sdB + dark compact remnant` binaries**: **9 GOLD twin-MS-excluded systems** (`+0.90` to `+2.08 mag` fainter than an equal-mass MS+MS inner binary in CatWISE `M_W1`, `G_std = 4.4-8.4 mmag` over `5.1-5.4 yr` of Gaia `EpochPhotometry`) and **8 SILVER single-MS-excluded systems** (`m2,min = 0.56-1.00 M_sun`, including `Ton 1059`). Five Gold systems sit at or above the `1.40 M_sun` Chandrasekhar limit (`m2,min = 1.37-1.67 M_sun`), anchored by super-Chandrasekhar `DR4 931348922106072704` (`1.67 [1.52, 1.84] M_sun`, `P(m2 > 1.38 M_sun) = 97.5%`), `123.2-sigma` spectroscopically confirmed `sdB` `TIC 231695087` (`DR4 6458289756891994240`, `1.43 M_sun`), and eccentric `e = 0.323` LAMOST-confirmed `sdB` `DR4 252329740960393984` (`1.37 M_sun` canonical; `1.51 M_sun` at its LAMOST `m1 = 0.62 M_sun`).
+2. **Track B (Eight Uncatalogued Red-Giant Dormant Neutron-Star and Lower Mass-Gap Binaries):** Lying entirely outside `gaiadr4.bh_two_body_orbit` and validated externally by blind recovery of `Gaia NS1` (`DR4 6328149636482597888`, El-Badry et al. 2024), our eight quiet (`G_std = 1.6-8.3 mmag`) red-giant systems span `m2 = 1.10-2.73 M_sun` and `fluxratio = -0.105 to +0.088`, led by supernova-kick eccentric `DR4 6026405914537312768` (`P = 1,953 d`, `e = 0.717`, `m2 = 1.68 M_sun`), completely isolated `DR4 3076065988396801280` (`0` neighbors in `15"`, `m2 = 1.435 M_sun`, `fr = -0.028`), eccentric `DR4 2171257911196323968` (`e = 0.444`, `m2 = 2.267 M_sun`, `fr = -0.053`), `DR4 5907550013240849152` (`1.357 M_sun`, `fr = -0.016`), and edge-on `i = 95.25 deg` `DR4 5940660710728553344` (`2.653 M_sun`, transparently noting the inner F+F binary alternative pending blue spectroscopy).
+
+## Repository Contents
+
+- `tables/gold12_sdb_and_rg_dark_remnants.csv`: Curated **Gold 12** portfolio (`7` Track A `sdOB/sdB` + `5` Track B Red Giants) in Sky Atlas schema with `0` overlap against the `156`-ID Published Discovery Registry and `126`-ID `gaiadr4.bh_two_body_orbit` catalog.
+- `tables/as040_allsky_sdb_dark_remnants_17.csv`: Complete `18`-row Track A archive (`9` unpublished GOLD + `8` unpublished SILVER + `BPS BS 16981-0016` benchmark clearly flagged) with `10,000`-draw MC posteriors and live 66-month Gaia DR4 `EpochPhotometry` metrics.
+- `tables/as040_rg_dormant_ns_massgap_8.csv`: Complete `9`-row Track B archive (`8` uncatalogued red giants + `Gaia NS1` benchmark clearly flagged) with Gaia `nss_masses` / Keplerian MC posteriors, consistent Pecaut & Mamajek (2013) single-MS and twin-MS `fluxratio` predictions, and 66-month Gaia `EpochPhotometry` metrics.
+- `tables/as040_allsky_subms_funnel_audit.csv`: Complete `12`-face HEALPix Level-0 selection funnel (`22,208 -> 21,911 -> 224 -> 204 -> 17`) and systematic trap breakdown.
+- `figures/fig1_sdb_allsky_dark_remnants_and_ir_exclusion.png`: All-sky Gaia DR4 `SubMS` HR diagram and CatWISE `M_W1` single-MS and twin-MS infrared exclusion proof (`300` DPI).
+- `figures/fig2_eccentricity_period_mass_and_rg_dormant_ns.png`: Track A `(P_orb, e)` orbital architecture bridging `BPS BS 16981-0016` to `Gaia-BH6`, paired with the Track B `(m2, fluxratio)` dark-companion plane alongside `Gaia NS1` (`300` DPI).
+- `figures/gold12_dark_remnants_cutout_sheet.png`: `12`-panel `30" x 30"` optical sky cutout sheet (`min pixel_std = 25.1`, `300` DPI).
+- `verify_as040.py`: Standalone pure-Python-standard-library verification suite (`16/16` checks; zero third-party dependencies).
+- `manifest.json`: SHA-256 checksums for all archive files.
+- `.zenodo.json`, `CITATION.cff`, `LICENSE`: Zenodo metadata, citation metadata, and MIT License.
+
+## Verification
+
+Run the standalone pure-stdlib verification script from the archive root:
+
+```bash
+python3 verify_as040.py
+```
+
+Expected output: `SUMMARY: 16/16 PASS`.

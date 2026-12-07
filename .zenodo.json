@@ -1,0 +1,34 @@
+{
+  "title": "All-Sky Gaia DR4 Discovery of Nine Wide-Orbit Hot Subdwarf (sdOB/sdB) + Dark Compact-Remnant Binaries Bridging the Chandrasekhar Limit and Eight Uncatalogued Red-Giant Dormant Neutron-Star and Mass-Gap Candidates (AS-040)",
+  "upload_type": "dataset",
+  "description": "Open-data archive for Space Dealer Astronomy Study AS-040 (Slop Dealer Research Institute, Perth, WA, Australia). Presents a 100% all-sky 12-face HEALPix Gaia DR4 non-single-star census (22,208 blue wide-orbit rows, 21,911 unique stars -> 224 stripped-core SubMS stars -> 204 live multi-archive vetted systems) that blindly recovers Gaia-BH6, DR4 BH 2047645660063606144, AS-025/027 5802024079827080448, and BPS BS 16981-0016 (Geier et al. 2023), while eliminating 176 luminous composite binaries and blends via CatWISE2020 infrared luminosity limits to uncover 17 unpublished visually isolated sdOB/sdB + dark compact-remnant binaries: 9 GOLD twin-MS-excluded systems (+0.90 to +2.08 mag fainter in CatWISE M_W1 than even an equal-mass MS+MS inner binary, five bridging or exceeding the 1.40 M_sun Chandrasekhar limit at m2,min = 1.37-1.67 M_sun led by DR4 931348922106072704 at 1.67 [1.52, 1.84] M_sun, 123.2-sigma confirmed sdB TIC 231695087 at 1.43 M_sun, and eccentric e = 0.323 LAMOST sdB DR4 252329740960393984 at 1.37-1.51 M_sun) plus 8 SILVER single-MS-excluded siblings. Paired with 8 uncatalogued red-giant dormant neutron-star and lower mass-gap binaries outside gaiadr4.bh_two_body_orbit (m2 = 1.10-2.73 M_sun, validated by blind recovery of Gaia NS1), 10,000-draw Monte Carlo posteriors, 27/27 direct 66-month ESA Gaia DR4 EpochPhotometry stability verifications (1.6-13.5 mmag), 12/12 isolated 30x30 arcsec Gold optical cutouts (min pixel_std = 25.1), 3 publication figures, and a standalone 16/16 verification suite. Full paper: https://slopdealer.com/research/papers/as-040/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "hot subdwarf",
+    "sdB",
+    "sdOB",
+    "dormant neutron star",
+    "Chandrasekhar limit",
+    "white dwarf",
+    "mass gap",
+    "astrometric binaries",
+    "CatWISE2020",
+    "EpochPhotometry",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-040/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

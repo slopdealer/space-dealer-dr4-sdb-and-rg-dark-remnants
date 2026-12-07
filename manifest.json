@@ -1,0 +1,69 @@
+{
+  "study_id": "AS-040",
+  "title": "All-Sky Gaia DR4 Discovery of Nine Wide-Orbit Hot Subdwarf (sdOB/sdB) + Dark Compact-Remnant Binaries Bridging the Chandrasekhar Limit and Eight Uncatalogued Red-Giant Dormant Neutron-Star and Mass-Gap Candidates",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "license": "MIT",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "size_bytes": 2501,
+      "sha256": "68a6cc59dca6c55a243f7309cd06922e7a6b4dff8de642d77fc8f272c0dd04ba"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 813,
+      "sha256": "880035fabf3563f135ce9567a0cdbc3159d5f3bbb324f899a5418663433d0082"
+    },
+    {
+      "path": "figures/fig1_sdb_allsky_dark_remnants_and_ir_exclusion.png",
+      "size_bytes": 1784708,
+      "sha256": "32e5dea49a8c1c25f37ace362d215a7f90d478bfb2b62f42a5529aae1ce3edbf"
+    },
+    {
+      "path": "figures/fig2_eccentricity_period_mass_and_rg_dormant_ns.png",
+      "size_bytes": 744206,
+      "sha256": "69bed891cfe9a99ede1fb02000f5d64cc94309f25aec5f4fabecca3cecdaa304"
+    },
+    {
+      "path": "figures/gold12_dark_remnants_cutout_sheet.png",
+      "size_bytes": 1120144,
+      "sha256": "6975de09d4efccf46df9a4773df2b1ea37b4b9b8f3ceeb96e5488d19d5f5e56b"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 5290,
+      "sha256": "ebbcfb9d5e2d815a5a8ea3d816e23c42437f65d1dcff14852fdb29c105862b99"
+    },
+    {
+      "path": "tables/as040_allsky_sdb_dark_remnants_17.csv",
+      "size_bytes": 9928,
+      "sha256": "2ddc3968bae95b3519b6b5de8321e8e35b40dc6168c564ec3ea4124cccf94048"
+    },
+    {
+      "path": "tables/as040_allsky_subms_funnel_audit.csv",
+      "size_bytes": 3652,
+      "sha256": "a66b21bc82e06ff538868ce1710b0817a214d296d8b03a655ae3c8553912216b"
+    },
+    {
+      "path": "tables/as040_rg_dormant_ns_massgap_8.csv",
+      "size_bytes": 5782,
+      "sha256": "a1287366cf03b3efcc1bfca6d31f62ac59f8721455f16001f229263f67b639ba"
+    },
+    {
+      "path": "tables/gold12_sdb_and_rg_dark_remnants.csv",
+      "size_bytes": 8346,
+      "sha256": "ded01e0fbc10cd85f20fd39bcd389bb6922fcc10b4443a913957710debc39169"
+    },
+    {
+      "path": "verify_as040.py",
+      "size_bytes": 15021,
+      "sha256": "978432a8cdd4b2e7e148091fba2674c5182cea00981c7dce92c2d049e95d8737"
+    }
+  ]
+}

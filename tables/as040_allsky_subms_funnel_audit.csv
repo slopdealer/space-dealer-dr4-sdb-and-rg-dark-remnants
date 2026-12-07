@@ -1,0 +1,22 @@
+row_type,region_or_stage,n_raw_blue_nss_rows,n_raw_unique_stars,n_subms_void_unique,n_excluded_bh_catalog,n_excluded_published_registry,n_live_vetted,n_rejected_composite_or_blend,n_visual_demoted_bronze,n_benchmark_geier2023,n_unpublished_gold,n_unpublished_silver,n_unpublished_total,notes
+HEALPIX_FACE,HEALPix_L0_Face_00,2194.0,2165.0,6,1.0,0.0,5.0,4.0,0.0,0.0,1.0,0.0,1.0,Nested HEALPix Level-0 face 0 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_01,494.0,479.0,5,0.0,0.0,5.0,3.0,0.0,0.0,1.0,1.0,2.0,Nested HEALPix Level-0 face 1 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_02,422.0,410.0,21,0.0,0.0,17.0,13.0,0.0,0.0,1.0,1.0,2.0,Nested HEALPix Level-0 face 2 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_03,3430.0,3383.0,16,1.0,0.0,14.0,13.0,0.0,0.0,0.0,0.0,0.0,Nested HEALPix Level-0 face 3 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_04,234.0,224.0,17,0.0,0.0,14.0,14.0,0.0,0.0,0.0,0.0,0.0,Nested HEALPix Level-0 face 4 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_05,3008.0,2978.0,6,0.0,0.0,3.0,2.0,0.0,0.0,1.0,0.0,1.0,Nested HEALPix Level-0 face 5 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_06,273.0,257.0,16,0.0,0.0,16.0,14.0,0.0,1.0,0.0,1.0,1.0,Nested HEALPix Level-0 face 6 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_07,1563.0,1547.0,27,0.0,0.0,27.0,23.0,0.0,0.0,1.0,1.0,2.0,Nested HEALPix Level-0 face 7 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_08,462.0,445.0,15,0.0,0.0,15.0,14.0,0.0,0.0,0.0,0.0,0.0,Nested HEALPix Level-0 face 8 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_09,6199.0,6132.0,25,0.0,0.0,25.0,22.0,0.0,0.0,2.0,1.0,3.0,Nested HEALPix Level-0 face 9 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_10,3413.0,3390.0,45,0.0,1.0,42.0,35.0,2.0,0.0,0.0,3.0,3.0,Nested HEALPix Level-0 face 10 (1/12 of full 4pi Gaia DR4 sky)
+HEALPIX_FACE,HEALPix_L0_Face_11,516.0,501.0,25,0.0,0.0,21.0,19.0,0.0,0.0,2.0,0.0,2.0,Nested HEALPix Level-0 face 11 (1/12 of full 4pi Gaia DR4 sky)
+ALL_SKY_TOTAL,ALL_SKY_12_FACES_TOTAL,22208.0,21911.0,224,2.0,1.0,204.0,176.0,2.0,1.0,9.0,8.0,17.0,100% all-sky Gaia DR4 nss_two_body_orbit census; 224 -> 221 uncat -> 205 clean -> 204 live vetted -> 17 unpublished + 1 Geier+23 benchmark
+SYSTEMATIC_AUDIT,STAGE_01_BLIND_BENCHMARKS_EXCLUDED,,,4,,,,,,,,,,"Gaia-BH6 (482419939396318208), DR4 BH (2047645660063606144), AS-025/027 (5802024079827080448), BPS BS 16981-0016 (3649963989549165440)"
+SYSTEMATIC_AUDIT,STAGE_02_ASTROMETRIC_OR_LOW_AMF_CUT,,,17,,,,,,,,,,16 uncatalogued SubMS_void stars below AMF>=0.15 / astrometric quality gate + 1 non-vetted edge row (221 -> 204)
+SYSTEMATIC_AUDIT,TRAP_AUDIT_LUMINOUS_COMPOSITE_IR,,,160,,,,,,,,,,SubMS_void stars with M_W1 < 4.5 or (G-W1)_0 > 1.0 indicating luminous F/G/K main-sequence companions
+SYSTEMATIC_AUDIT,TRAP_AUDIT_CLOSE_NEIGHBOR_3ARCSEC,,,15,,,,,,,,,,Vetted SubMS_void stars with >=1 Gaia neighbor inside 3 arcsec
+SYSTEMATIC_AUDIT,TRAP_AUDIT_ERASS1_COMPOSITE_XRAY,,,2,,,,,,,,,,"Both eRASS1 X-ray matches (5214328517707616128, 6000470913446471424) proved luminous composite active companions (M_W1=3.43-3.53)"
+SYSTEMATIC_AUDIT,TRAP_AUDIT_SCANLAW_OR_EXTINCTION_FLAG,,,0,,,,,,,,,,"Scan-law period alias flags=0, high-|b| extinction-sanity flags=0"
+SYSTEMATIC_AUDIT,TRAP_AUDIT_VISUAL_CUTOUT_DEMOTIONS,,,2,,,,,,,,,,6077481532482348032 (bright star 10 arcsec NE on DSS2) and 6066406014450892288 (faint low-|b| with 2 neighbors in 6 arcsec)
+SYSTEMATIC_AUDIT,STAGE_03_LOW_TIER_NON_EXCLUSION_RESIDUAL,,,8,,,,,,,,,,Additional non-excluded low-mass/GOF-flagged rows below Silver IR exclusion threshold
