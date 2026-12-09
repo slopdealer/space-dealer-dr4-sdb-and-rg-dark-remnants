@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "size_bytes": 2501,
-      "sha256": "68a6cc59dca6c55a243f7309cd06922e7a6b4dff8de642d77fc8f272c0dd04ba"
+      "size_bytes": 2426,
+      "sha256": "9e7459846179897a50736c5b7a6388eadbd7714c7c2eae3a01b3551171a52d5c"
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 813,
-      "sha256": "880035fabf3563f135ce9567a0cdbc3159d5f3bbb324f899a5418663433d0082"
+      "size_bytes": 738,
+      "sha256": "9461891362c2972e54639ecf33bf2a805b2bd9518833c4db62d118d37642056c"
     },
     {
       "path": "figures/fig1_sdb_allsky_dark_remnants_and_ir_exclusion.png",
@@ -37,8 +37,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 8006,
-      "sha256": "3f109722361517dea28a251b0c84a65aabc45246e64265226382e3a1ccbed2ff"
+      "size_bytes": 8713,
+      "sha256": "50e9bf0c4ea217e6e20e138e5edc0e7e8b2d5a89513b1c2a91b0f81b61d46be4"
     },
     {
       "path": "tables/as040_allsky_sdb_dark_remnants_17.csv",

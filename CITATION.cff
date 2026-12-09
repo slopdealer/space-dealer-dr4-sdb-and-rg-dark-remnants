@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "All-Sky Gaia DR4 Discovery of Nine Wide-Orbit Hot Subdwarf (sdOB/sdB) + Dark Compact-Remnant Binaries Bridging the Chandrasekhar Limit and Eight Uncatalogued Red-Giant Dormant Neutron-Star and Mass-Gap Candidates (AS-040)"
+title: "Gaia DR4 Orbits Implying Massive Unseen Companions to Nine Known Hot Subdwarfs and Eight Red Giants: Neutron-Star and Mass-Gap Candidates (AS-040)"
 message: "If you use these Gaia DR4 all-sky hot-subdwarf and red-giant dark compact-remnant catalogs, Monte Carlo posteriors, 12-face HEALPix funnel audits, or verification scripts, please cite this study."
 type: dataset
 authors:
