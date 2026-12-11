@@ -3,17 +3,17 @@
   "title": "All-Sky Gaia DR4 Discovery of Nine Wide-Orbit Hot Subdwarf (sdOB/sdB) + Dark Compact-Remnant Binaries Bridging the Chandrasekhar Limit and Eight Uncatalogued Red-Giant Dormant Neutron-Star and Mass-Gap Candidates",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "license": "MIT",
-  "file_count": 12,
+  "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "size_bytes": 1783,
-      "sha256": "fcf5c7ea4616e1801b9717d29e20e0c2aad08d62961a3570b535e1992587e52e"
+      "size_bytes": 1733,
+      "sha256": "d23c1c6f41867f1d93bff389e588d57ddc4233a4bb7152027205859925e783a8"
     },
     {
       "path": "CITATION.cff",
       "size_bytes": 738,
-      "sha256": "038e9e467fba94d55df2a34010e8fe6fddcd1d8b7ea908b263870f7a4d5c3efc"
+      "sha256": "113d788d032885642bce8173b56d3eb073f64e2c4ae2779a3536e11b536dfcb8"
     },
     {
       "path": "figures/fig1_sdb_allsky_dark_remnants_and_ir_exclusion.png",
@@ -64,6 +64,11 @@
       "path": "verify_as040.py",
       "size_bytes": 15097,
       "sha256": "77b58f19e882f909d6f53359e9310ce599de9909ed6fa8f3603811732a6ee531"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "size_bytes": 422,
+      "sha256": "11a6b50bbf5b075deb69d30c96cfcd409f632e7035e02b193ddea404e1890bb2"
     }
   ]
 }
