@@ -1,0 +1,2 @@
+gaia_dr4_source_id,name_in_study,status_before,status_now,note
+931348922106072704,Gaia DR4 931348922106072704,Gold Discovery,Gold Discovery,"He et al. (2025, A&A 693, A121) have already confirmed the hot subdwarf spectroscopically (Teff 24,740 K, log g 5.50) and list it as single-lined. Taubenheim (2026, Zenodo doi:10.5281/zenodo.24969465, 8 December 2026) later reported the same massive dark companion independently."

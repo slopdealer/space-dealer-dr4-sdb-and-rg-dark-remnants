@@ -11,6 +11,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 3 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 This open-data publication archive accompanies Space Dealer Study AS-040. Combining a 100% all-sky Gaia Data Release 4 (DR4) non-single-star census across all 12 nested HEALPix Level-0 sky faces (`22,208` blue wide-orbit rows, `21,911` unique stars) with CatWISE2020 infrared twin-main-sequence exclusion, `10,000`-draw Monte Carlo dynamical mass posteriors, direct 66-month ESA Gaia DR4 `EpochPhotometry` Cloud-Parquet stability verification (`27/27` targets), `eRASS1` / `AAVSO VSX` / `15"` neighbor vetting, and crisp `30" x 30"` optical sky cutouts (`12/12` Gold isolated, `min pixel_std = 25.1`), AS-040 delivers two zero-overlap dark-remnant discovery populations:
@@ -71,6 +73,16 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `1350113181268869632` | LAMOST sdOB DR4 1350113181268869632 | Unchanged: Gold Discovery | The hot subdwarf classification comes from earlier LAMOST studies (ApJ 881, 135, 2019; ApJS 256, 28, 2021); the astrometric orbit fails the published Gaia reliability cut (parallax S/N 11.5 against 20.6 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 11.5 against 20.6 needed), so it is a lower-confidence orbit. |
 | `5706523278679082752` | Gaia DR4 5706523278679082752 | Unchanged: Gold Discovery | Already listed as a hot subdwarf candidate in A&A 621, A38 (2019); its astrometric orbit fails the published Gaia reliability cut (parallax S/N 9.2 against 12.8 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 9.2 against 12.8 needed), so it is a lower-confidence orbit. |
 | `6683726955263012864` | Gaia DR4 6683726955263012864 | Unchanged: Gold Discovery | Already listed as a hot subdwarf candidate in A&A 621, A38 (2019); its astrometric orbit narrowly fails the published Gaia reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 20.2 against 20.5 needed), so it is a lower-confidence orbit. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `931348922106072704` | Gaia DR4 931348922106072704 | Gold Discovery | He et al. (2025, A&A 693, A121) have already confirmed the hot subdwarf spectroscopically (Teff 24,740 K, log g 5.50) and list it as single-lined. Taubenheim (2026, Zenodo doi:10.5281/zenodo.24969465, 8 December 2026) later reported the same massive dark companion independently. |
 
 ## Acknowledgements
 

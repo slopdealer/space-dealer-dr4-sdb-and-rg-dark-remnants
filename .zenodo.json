@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 Orbits Implying Massive Unseen Companions to Nine Known Hot Subdwarfs and Eight Red Giants: Neutron-Star and Mass-Gap Candidates (AS-040)",
   "upload_type": "dataset",
-  "description": "A search of 22,208 blue wide-orbit Gaia DR4 binaries and a separate red-giant search recover known neutron-star and black-hole binaries and find 17 hot-subdwarf and 8 red-giant orbits whose mass functions imply unseen companions of about 0.6 to 2.7 solar masses. Most hot-subdwarf primaries were already catalogued as hot subdwarfs; the orbits and companions are new. The companion masses depend on assumed primary masses, the evidence that the companions are dark rests on infrared or astrometric flux limits, and several orbits fail standard reliability cuts or disagree with Gaia DR3, so these are neutron-star and mass-gap candidates that need spectroscopic orbits. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-040/",
+  "description": "A search of 22,208 blue wide-orbit Gaia DR4 binaries and a separate red-giant search recover known neutron-star and black-hole binaries and find 17 hot-subdwarf and 8 red-giant orbits whose mass functions imply unseen companions of about 0.6 to 2.7 solar masses. Most hot-subdwarf primaries were already catalogued as hot subdwarfs; the orbits and companions are new. The companion masses depend on assumed primary masses, the evidence that the companions are dark rests on infrared or astrometric flux limits, and several orbits fail standard reliability cuts or disagree with Gaia DR3, so these are neutron-star and mass-gap candidates that need spectroscopic orbits. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-040/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -31,5 +31,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }
